@@ -1,0 +1,20 @@
+{
+  "name": "propglue-dvr-integration",
+  "version": "1.0.0",
+  "description": "DVR/NVR integration adapters for PropGlue",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["dvr", "nvr", "surveillance", "property-management", "verkada", "hikvision", "dahua", "onvif"],
+  "author": "Greenwire Solutions",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.30.0"
+  }
+}
